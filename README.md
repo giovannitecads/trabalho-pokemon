@@ -22,8 +22,8 @@ Projeto desenvolvido para a atividade acadêmica utilizando React, Vite, Axios e
 https://pokeapi.co/
 
 ## Integrantes
-- SEU NOME AQUI
-- NOME DO SEGUNDO INTEGRANTE (se houver)
+- Giovanni Soares
+
 
 ## Como executar
 
